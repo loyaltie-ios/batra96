@@ -1,0 +1,81 @@
+name: Deploy to Sprinthost
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-sprinthost
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build site
+        run: npm run build
+
+      - name: Deploy dist to Sprinthost via rsync over SSH
+        env:
+          SSH_HOST: ${{ secrets.SPRINTHOST_HOST }}
+          SSH_USER: ${{ secrets.SPRINTHOST_USER }}
+          SSH_PORT: ${{ secrets.SPRINTHOST_PORT }}
+          SSH_PASSWORD: ${{ secrets.SPRINTHOST_PASSWORD }}
+          SSH_KEY: ${{ secrets.SPRINTHOST_SSH_KEY }}
+          TARGET_PATH: ${{ secrets.SPRINTHOST_PATH }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${SSH_HOST}" ] || [ -z "${SSH_USER}" ] || [ -z "${TARGET_PATH}" ]; then
+            echo "Error: SPRINTHOST_HOST, SPRINTHOST_USER, and SPRINTHOST_PATH secrets are required."
+            exit 1
+          fi
+
+          CLEAN_PATH="${TARGET_PATH%/}"
+          if [ -z "${CLEAN_PATH}" ] || [ "${CLEAN_PATH}" = "/" ] || [ "${CLEAN_PATH}" = "~" ] || [ "${CLEAN_PATH}" = "." ]; then
+            echo "Error: Refusing to rsync with --delete into unsafe path '${TARGET_PATH}'."
+            exit 1
+          fi
+
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+
+          PORT="${SSH_PORT:-22}"
+          SSH_OPTS="-p ${PORT} -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30"
+
+          RSYNC_ARGS=(
+            -avz
+            --delete
+            --exclude=.well-known/
+            --exclude=.htaccess
+            --exclude=cgi-bin/
+            --exclude=assets/aistudio/
+          )
+
+          if [ -n "${SSH_KEY}" ]; then
+            printf '%s\n' "${SSH_KEY}" > ~/.ssh/deploy_key
+            chmod 600 ~/.ssh/deploy_key
+            trap 'rm -f ~/.ssh/deploy_key' EXIT
+            rsync "${RSYNC_ARGS[@]}" -e "ssh -i ~/.ssh/deploy_key ${SSH_OPTS}" dist/ "${SSH_USER}@${SSH_HOST}:${CLEAN_PATH}/"
+          elif [ -n "${SSH_PASSWORD}" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq sshpass
+            export SSHPASS="${SSH_PASSWORD}"
+            sshpass -e rsync "${RSYNC_ARGS[@]}" -e "ssh ${SSH_OPTS}" dist/ "${SSH_USER}@${SSH_HOST}:${CLEAN_PATH}/"
+          else
+            echo "Error: Provide either SPRINTHOST_SSH_KEY or SPRINTHOST_PASSWORD secret."
+            exit 1
+          fi
