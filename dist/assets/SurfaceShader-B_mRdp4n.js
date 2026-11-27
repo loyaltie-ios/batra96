@@ -1,4 +1,4 @@
-import{a as e,i as t,n}from"./index-B0-3JRSy.js";import{i as r,n as i,r as a,t as o}from"./Triangle-qFQnJErr.js";import{l as s}from"./PatternLayer-XF4hlqH-.js";var c=e(t(),1),l=n(),u=`attribute vec2 position;attribute vec2 uv;varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position,0.,1.);}`,d=`precision highp float;
+import{a as e,i as t,n}from"./realty-C8tpS4nb.js";import{i as r,n as i,r as a,t as o}from"./Triangle-qFQnJErr.js";import{l as s}from"./PatternLayer-BxpuzZph.js";var c=e(t(),1),l=n(),u=`attribute vec2 position;attribute vec2 uv;varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position,0.,1.);}`,d=`precision highp float;
 varying vec2 vUv;uniform float time,scale,angle,warp,contrast,detail,grain,refraction,mode,variant;uniform vec2 resolution,cursor;uniform vec3 c1,c2,c3;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 mat2 rot(float a){return mat2(cos(a),-sin(a),sin(a),cos(a));}

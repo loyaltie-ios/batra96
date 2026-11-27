@@ -16,7 +16,7 @@ export default function SectionNavigation(){
   addEventListener('scroll',schedule,{passive:true});addEventListener('resize',measure);addEventListener('pageshow',measure);
   return ()=>{cancelAnimationFrame(frame);resize.disconnect();removeEventListener('scroll',schedule);removeEventListener('resize',measure);removeEventListener('pageshow',measure);};
  },[]);
- return <><a href="#" className="section-navigation-brand" aria-label="В начало страницы"><img src="assets/280-8454-imgBatra.svg" alt="Batra"/></a><aside ref={ref} className={'section-navigation '+(open?'is-open':'')} aria-label="Навигация по странице" onKeyDown={e=>{if(e.key==='Escape')setOpen(false);}}>
+ return <><a href="#" className="section-navigation-brand" aria-label="В начало страницы"><img src="/assets/280-8454-imgBatra.svg" alt="Batra"/></a><aside ref={ref} className={'section-navigation '+(open?'is-open':'')} aria-label="Навигация по странице" onKeyDown={e=>{if(e.key==='Escape')setOpen(false);}}>
   <button className="section-navigation-toggle" aria-expanded={open} aria-controls="section-navigation-menu" onClick={()=>setOpen(!open)}><span aria-hidden="true">☰</span> Разделы</button>
   <div id="section-navigation-menu" className="section-navigation-menu">
    <nav className="section-navigation-links" aria-label="Разделы сайта">{sections.map(([id,label])=><a className="section-navigation-link" key={id} href={'#'+id} onClick={()=>setOpen(false)}><span className="section-navigation-ticks" aria-hidden="true"><i/><i/><i/></span><span>{label}</span></a>)}</nav>

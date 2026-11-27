@@ -1,4 +1,4 @@
-const image=name=>'assets/render-imgImage'+name+'.webp';
+const image=name=>'/assets/render-imgImage'+name+'.webp';
 export const renderScenarios=[
  {label:'Обработка',mobileLabel:['Обработка','рендера'],before:image(402),after:image(401),alt:'Фасад жилого комплекса после обработки',beforeAlt:'Исходный рендер фасада'},
  {label:'Люди в кадре',mobileLabel:['Люди','в кадре'],before:image(400),after:image(399),alt:'Девушка у окна в интерьере квартиры',beforeAlt:'Интерьер квартиры без людей'},

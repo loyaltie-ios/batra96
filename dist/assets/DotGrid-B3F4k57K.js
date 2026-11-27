@@ -1,4 +1,4 @@
-import{a as e,i as t,n}from"./index-B0-3JRSy.js";var r=e(t(),1),i=n(),a=`#version 300 es
+import{a as e,i as t,n}from"./realty-C8tpS4nb.js";var r=e(t(),1),i=n(),a=`#version 300 es
 precision highp float;
 
 layout(location = 0) in vec2 aCorner;

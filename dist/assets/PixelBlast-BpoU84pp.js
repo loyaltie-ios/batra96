@@ -1,4 +1,4 @@
-import{a as e,i as t,n}from"./index-B0-3JRSy.js";var r=e(t(),1),i=n(),a=10,o=1.8,s={square:0,circle:1,triangle:2,diamond:3,cross:4,ring:5},c={none:0,grow:1,reveal:2},l=(e,t)=>(Math.floor(e)/2+Math.floor(t)*Math.floor(t)*.75)%1,u=(e,t)=>(l(e/4,t/4)*.25+l(e/2,t/2))*.25+l(e,t),d=Array.from({length:64},(e,t)=>u(t%8,Math.floor(t/8)).toFixed(6)).join(`, `),f=-6,p=10,m=`#version 300 es
+import{a as e,i as t,n}from"./realty-C8tpS4nb.js";var r=e(t(),1),i=n(),a=10,o=1.8,s={square:0,circle:1,triangle:2,diamond:3,cross:4,ring:5},c={none:0,grow:1,reveal:2},l=(e,t)=>(Math.floor(e)/2+Math.floor(t)*Math.floor(t)*.75)%1,u=(e,t)=>(l(e/4,t/4)*.25+l(e/2,t/2))*.25+l(e,t),d=Array.from({length:64},(e,t)=>u(t%8,Math.floor(t/8)).toFixed(6)).join(`, `),f=-6,p=10,m=`#version 300 es
 void main() {
   vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));
   gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);

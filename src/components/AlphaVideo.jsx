@@ -35,6 +35,6 @@ export default function AlphaVideo({name,label,poster,className=''}){
  return <div className={`case-image alpha-video ${className}`} role="img" aria-label={label}>
   <img className="alpha-poster" src={poster} alt="" style={{visibility:ready?'hidden':'visible'}}/>
   <canvas ref={canvasRef} width="960" height="720" style={{visibility:ready?'visible':'hidden'}} aria-hidden="true"/>
-  <video ref={videoRef} className="alpha-source" src={`assets/${name}-packed.mp4`} muted loop playsInline preload="metadata" disablePictureInPicture disableRemotePlayback aria-hidden="true" tabIndex={-1}/>
+  <video ref={videoRef} className="alpha-source" src={`/assets/${name}-packed.mp4`} muted loop playsInline preload="metadata" disablePictureInPicture disableRemotePlayback aria-hidden="true" tabIndex={-1}/>
  </div>;
 }

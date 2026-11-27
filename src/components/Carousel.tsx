@@ -763,8 +763,8 @@ function Card({
       }}
     >
       <img
-        src={`assets/carousel/${shot}-800.webp`}
-        srcSet={`assets/carousel/${shot}-800.webp 800w, assets/carousel/${shot}-1494.webp 1494w`}
+        src={`/assets/carousel/${shot}-800.webp`}
+        srcSet={`/assets/carousel/${shot}-800.webp 800w, /assets/carousel/${shot}-1494.webp 1494w`}
         sizes="(max-width: 960px) 62vw, 520px"
         alt={description}
         loading="lazy"

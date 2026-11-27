@@ -5,7 +5,7 @@
     "stickers": [
       {
         "id": "family",
-        "src": "assets/stickers/yurkinoDesktop-family.webp",
+        "src": "/assets/stickers/yurkinoDesktop-family.webp",
         "x": 19,
         "y": 27,
         "width": 311,
@@ -14,7 +14,7 @@
       },
       {
         "id": "cloud",
-        "src": "assets/stickers/yurkinoDesktop-cloud.svg",
+        "src": "/assets/stickers/yurkinoDesktop-cloud.svg",
         "x": 645,
         "y": 256,
         "width": 149,
@@ -23,7 +23,7 @@
       },
       {
         "id": "couple",
-        "src": "assets/stickers/yurkinoDesktop-couple.webp",
+        "src": "/assets/stickers/yurkinoDesktop-couple.webp",
         "x": 533,
         "y": 36,
         "width": 246,
@@ -32,7 +32,7 @@
       },
       {
         "id": "building",
-        "src": "assets/stickers/yurkinoDesktop-building.webp",
+        "src": "/assets/stickers/yurkinoDesktop-building.webp",
         "x": 192,
         "y": 38,
         "width": 411,
@@ -41,7 +41,7 @@
       },
       {
         "id": "flower",
-        "src": "assets/stickers/yurkinoDesktop-flower.svg",
+        "src": "/assets/stickers/yurkinoDesktop-flower.svg",
         "x": 422,
         "y": 28,
         "width": 144,
@@ -50,7 +50,7 @@
       },
       {
         "id": "heart",
-        "src": "assets/stickers/yurkinoDesktop-heart.svg",
+        "src": "/assets/stickers/yurkinoDesktop-heart.svg",
         "x": 660,
         "y": 54,
         "width": 129,
@@ -59,7 +59,7 @@
       },
       {
         "id": "embroidery",
-        "src": "assets/stickers/yurkinoDesktop-embroidery.webp",
+        "src": "/assets/stickers/yurkinoDesktop-embroidery.webp",
         "x": 340,
         "y": 238,
         "width": 341,
@@ -68,7 +68,7 @@
       },
       {
         "id": "palette",
-        "src": "assets/stickers/yurkinoDesktop-palette.svg",
+        "src": "/assets/stickers/yurkinoDesktop-palette.svg",
         "x": 80,
         "y": 350,
         "width": 238,
@@ -77,7 +77,7 @@
       },
       {
         "id": "logo",
-        "src": "assets/stickers/yurkinoDesktop-logo.svg",
+        "src": "/assets/stickers/yurkinoDesktop-logo.svg",
         "x": 178,
         "y": 213,
         "width": 273,
@@ -86,7 +86,7 @@
       },
       {
         "id": "spiral",
-        "src": "assets/stickers/yurkinoDesktop-spiral.svg",
+        "src": "/assets/stickers/yurkinoDesktop-spiral.svg",
         "x": 310,
         "y": 413,
         "width": 122,
@@ -95,7 +95,7 @@
       },
       {
         "id": "branch",
-        "src": "assets/stickers/yurkinoDesktop-branch.svg",
+        "src": "/assets/stickers/yurkinoDesktop-branch.svg",
         "x": 664,
         "y": 366,
         "width": 120,
@@ -104,7 +104,7 @@
       },
       {
         "id": "waves",
-        "src": "assets/stickers/yurkinoDesktop-waves.svg",
+        "src": "/assets/stickers/yurkinoDesktop-waves.svg",
         "x": 331,
         "y": 192,
         "width": 125,
@@ -113,7 +113,7 @@
       },
       {
         "id": "consultant",
-        "src": "assets/stickers/yurkinoDesktop-consultant.webp",
+        "src": "/assets/stickers/yurkinoDesktop-consultant.webp",
         "x": 527,
         "y": 279,
         "width": 182,
@@ -122,7 +122,7 @@
       },
       {
         "id": "horse",
-        "src": "assets/stickers/yurkinoDesktop-horse.webp",
+        "src": "/assets/stickers/yurkinoDesktop-horse.webp",
         "x": 31,
         "y": 203,
         "width": 208,
@@ -137,7 +137,7 @@
     "stickers": [
       {
         "id": "book",
-        "src": "assets/stickers/bearDesktop-book.webp",
+        "src": "/assets/stickers/bearDesktop-book.webp",
         "x": 457,
         "y": 50,
         "width": 346,
@@ -146,7 +146,7 @@
       },
       {
         "id": "buildings",
-        "src": "assets/stickers/bearDesktop-buildings.webp",
+        "src": "/assets/stickers/bearDesktop-buildings.webp",
         "x": 313,
         "y": 24,
         "width": 237,
@@ -155,7 +155,7 @@
       },
       {
         "id": "horse",
-        "src": "assets/stickers/bearDesktop-horse.svg",
+        "src": "/assets/stickers/bearDesktop-horse.svg",
         "x": 514,
         "y": 99,
         "width": 291,
@@ -164,7 +164,7 @@
       },
       {
         "id": "duck",
-        "src": "assets/stickers/bearDesktop-duck.svg",
+        "src": "/assets/stickers/bearDesktop-duck.svg",
         "x": 80,
         "y": 18,
         "width": 286,
@@ -173,7 +173,7 @@
       },
       {
         "id": "stars",
-        "src": "assets/stickers/bearDesktop-stars.webp",
+        "src": "/assets/stickers/bearDesktop-stars.webp",
         "x": 228,
         "y": 201,
         "width": 184,
@@ -182,7 +182,7 @@
       },
       {
         "id": "keys",
-        "src": "assets/stickers/bearDesktop-keys.webp",
+        "src": "/assets/stickers/bearDesktop-keys.webp",
         "x": 364,
         "y": 220,
         "width": 201,
@@ -191,7 +191,7 @@
       },
       {
         "id": "logo",
-        "src": "assets/stickers/bearDesktop-logo.svg",
+        "src": "/assets/stickers/bearDesktop-logo.svg",
         "x": 512,
         "y": 241,
         "width": 193,
@@ -200,7 +200,7 @@
       },
       {
         "id": "constellations",
-        "src": "assets/stickers/bearDesktop-constellations.svg",
+        "src": "/assets/stickers/bearDesktop-constellations.svg",
         "x": 84,
         "y": 313,
         "width": 547,
@@ -209,7 +209,7 @@
       },
       {
         "id": "tower",
-        "src": "assets/stickers/bearDesktop-tower.webp",
+        "src": "/assets/stickers/bearDesktop-tower.webp",
         "x": 27,
         "y": 128,
         "width": 227,
@@ -224,7 +224,7 @@
     "stickers": [
       {
         "id": "book",
-        "src": "assets/stickers/bearDesktop-book-mobile-clean.webp",
+        "src": "/assets/stickers/bearDesktop-book-mobile-clean.webp",
         "x": 124,
         "y": 54,
         "width": 168,
@@ -233,7 +233,7 @@
       },
       {
         "id": "buildings",
-        "src": "assets/stickers/bearMobile-buildings.webp",
+        "src": "/assets/stickers/bearMobile-buildings.webp",
         "x": 90,
         "y": 14,
         "width": 115,
@@ -242,7 +242,7 @@
       },
       {
         "id": "horse",
-        "src": "assets/stickers/bearMobile-horse.svg",
+        "src": "/assets/stickers/bearMobile-horse.svg",
         "x": 133,
         "y": 81,
         "width": 142,
@@ -251,7 +251,7 @@
       },
       {
         "id": "duck",
-        "src": "assets/stickers/bearMobile-duck.svg",
+        "src": "/assets/stickers/bearMobile-duck.svg",
         "x": 8,
         "y": 26,
         "width": 140,
@@ -260,7 +260,7 @@
       },
       {
         "id": "stars",
-        "src": "assets/stickers/bearMobile-stars.webp",
+        "src": "/assets/stickers/bearMobile-stars.webp",
         "x": 68,
         "y": 136,
         "width": 90,
@@ -269,7 +269,7 @@
       },
       {
         "id": "keys",
-        "src": "assets/stickers/bearMobile-keys.webp",
+        "src": "/assets/stickers/bearMobile-keys.webp",
         "x": 113,
         "y": 172,
         "width": 99,
@@ -278,7 +278,7 @@
       },
       {
         "id": "logo",
-        "src": "assets/stickers/bearMobile-logo.svg",
+        "src": "/assets/stickers/bearMobile-logo.svg",
         "x": 184,
         "y": 178,
         "width": 94,
@@ -287,7 +287,7 @@
       },
       {
         "id": "constellations",
-        "src": "assets/stickers/bearDesktop-constellations-mobile-clean.svg",
+        "src": "/assets/stickers/bearDesktop-constellations-mobile-clean.svg",
         "x": 20,
         "y": 239,
         "width": 266,
@@ -296,7 +296,7 @@
       },
       {
         "id": "tower",
-        "src": "assets/stickers/bearMobile-tower.webp",
+        "src": "/assets/stickers/bearMobile-tower.webp",
         "x": 14,
         "y": 111,
         "width": 110,
@@ -311,7 +311,7 @@
     "stickers": [
       {
         "id": "family",
-        "src": "assets/stickers/yurkinoMobile-family.webp",
+        "src": "/assets/stickers/yurkinoMobile-family.webp",
         "x": 5,
         "y": 5,
         "width": 146,
@@ -320,7 +320,7 @@
       },
       {
         "id": "flower",
-        "src": "assets/stickers/yurkinoMobile-flower.svg",
+        "src": "/assets/stickers/yurkinoMobile-flower.svg",
         "x": 138,
         "y": 33,
         "width": 68,
@@ -329,7 +329,7 @@
       },
       {
         "id": "cloud",
-        "src": "assets/stickers/yurkinoDesktop-cloud-mobile-clean.svg",
+        "src": "/assets/stickers/yurkinoDesktop-cloud-mobile-clean.svg",
         "x": 223,
         "y": 158,
         "width": 70,
@@ -338,7 +338,7 @@
       },
       {
         "id": "couple",
-        "src": "assets/stickers/yurkinoMobile-couple.webp",
+        "src": "/assets/stickers/yurkinoMobile-couple.webp",
         "x": 163,
         "y": 46,
         "width": 115,
@@ -347,7 +347,7 @@
       },
       {
         "id": "building",
-        "src": "assets/stickers/yurkinoMobile-building.webp",
+        "src": "/assets/stickers/yurkinoMobile-building.webp",
         "x": 47,
         "y": 81,
         "width": 192,
@@ -356,7 +356,7 @@
       },
       {
         "id": "heart",
-        "src": "assets/stickers/yurkinoMobile-heart.svg",
+        "src": "/assets/stickers/yurkinoMobile-heart.svg",
         "x": 226,
         "y": 48,
         "width": 61,
@@ -365,7 +365,7 @@
       },
       {
         "id": "embroidery",
-        "src": "assets/stickers/yurkinoMobile-embroidery.webp",
+        "src": "/assets/stickers/yurkinoMobile-embroidery.webp",
         "x": 117,
         "y": 176,
         "width": 160,
@@ -374,7 +374,7 @@
       },
       {
         "id": "palette",
-        "src": "assets/stickers/yurkinoDesktop-palette-mobile-clean.svg",
+        "src": "/assets/stickers/yurkinoDesktop-palette-mobile-clean.svg",
         "x": 13,
         "y": 260,
         "width": 112,
@@ -383,7 +383,7 @@
       },
       {
         "id": "spiral",
-        "src": "assets/stickers/yurkinoMobile-spiral.svg",
+        "src": "/assets/stickers/yurkinoMobile-spiral.svg",
         "x": 120,
         "y": 242,
         "width": 58,
@@ -392,7 +392,7 @@
       },
       {
         "id": "branch",
-        "src": "assets/stickers/yurkinoMobile-branch.svg",
+        "src": "/assets/stickers/yurkinoMobile-branch.svg",
         "x": 228,
         "y": 256,
         "width": 57,
@@ -401,7 +401,7 @@
       },
       {
         "id": "waves",
-        "src": "assets/stickers/yurkinoMobile-waves.svg",
+        "src": "/assets/stickers/yurkinoMobile-waves.svg",
         "x": 110,
         "y": 141,
         "width": 59,
@@ -410,7 +410,7 @@
       },
       {
         "id": "consultant",
-        "src": "assets/stickers/yurkinoDesktop-consultant-mobile-clean.webp",
+        "src": "/assets/stickers/yurkinoDesktop-consultant-mobile-clean.webp",
         "x": 162,
         "y": 211,
         "width": 85,
@@ -419,7 +419,7 @@
       },
       {
         "id": "horse",
-        "src": "assets/stickers/yurkinoMobile-horse.webp",
+        "src": "/assets/stickers/yurkinoMobile-horse.webp",
         "x": 58,
         "y": 204,
         "width": 114,
@@ -428,7 +428,7 @@
       },
       {
         "id": "logo",
-        "src": "assets/stickers/yurkinoDesktop-logo-mobile-clean.svg",
+        "src": "/assets/stickers/yurkinoDesktop-logo-mobile-clean.svg",
         "x": 13,
         "y": 131,
         "width": 128,
