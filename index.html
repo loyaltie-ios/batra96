@@ -3,122 +3,99 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Batra — сайт в разработке</title>
+    <meta name="theme-color" content="#050507" />
+    <title>Batra — Сайт в разработке</title>
     <meta
       name="description"
-      content="Основной сайт студии Batra скоро появится здесь. Свяжитесь с нами в Telegram."
+      content="Если хотите обсудить проект прямо сейчас — напишите нам по кнопке ниже."
     />
     <link rel="stylesheet" href="/fonts.css" />
-    <style>
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html,
-      body {
-        height: 100%;
-        margin: 0;
-      }
-
-      body {
-        background: #f6f6f6;
-        color: #111111;
-        font-family: 'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        -webkit-font-smoothing: antialiased;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 24px;
-      }
-
-      .card {
-        width: 100%;
-        max-width: 480px;
-        background: #ffffff;
-        border: 1px solid #e2e2e2;
-        border-radius: 28px;
-        padding: 48px 40px;
-        text-align: center;
-      }
-
-      .logo {
-        display: block;
-        height: 30px;
-        width: auto;
-        margin: 0 auto 32px;
-      }
-
-      h1 {
-        margin: 0 0 14px;
-        font-size: 32px;
-        line-height: 1.15;
-        font-weight: 600;
-        letter-spacing: -0.02em;
-        color: #111111;
-      }
-
-      p {
-        margin: 0 0 32px;
-        font-size: 16px;
-        line-height: 1.5;
-        color: #555555;
-      }
-
-      .cta {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 15px 28px;
-        border-radius: 999px;
-        background: #111111;
-        color: #ffffff;
-        font-size: 15px;
-        font-weight: 500;
-        line-height: 1;
-        text-decoration: none;
-        transition: background-color 0.18s ease, transform 0.18s ease;
-      }
-
-      .cta:hover {
-        background: #2b2b2b;
-      }
-
-      .cta:active {
-        transform: scale(0.98);
-      }
-
-      @media (max-width: 480px) {
-        .card {
-          padding: 36px 24px;
-        }
-
-        h1 {
-          font-size: 26px;
-        }
-
-        p {
-          font-size: 15px;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="/src/coming-soon/comingSoon.css" />
   </head>
   <body>
-    <main class="card">
-      <img class="logo" src="/assets/figma/batra-logo.svg" alt="Batra" />
-      <h1>Сайт в разработке</h1>
-      <p>
-        Скоро здесь появится основной сайт студии. Если хотите обсудить проект уже сейчас — напишите нам в Telegram.
-      </p>
-      <a
-        class="cta"
-        href="https://t.me/lozhkinvs"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Написать в Telegram
-      </a>
-    </main>
+    <canvas id="ascii-bg" class="ascii-bg" aria-hidden="true"></canvas>
+    <div class="ambient-vignette" aria-hidden="true"></div>
+
+    <div class="stage">
+      <main id="tilt-card" class="card">
+        <div class="card-top-light" aria-hidden="true"></div>
+        <div class="card-glare" aria-hidden="true"></div>
+        <div class="card-sheen" aria-hidden="true"></div>
+
+        <div class="card-content">
+          <img
+            class="logo"
+            src="/assets/figma/batra-logo.svg"
+            alt="Batra"
+            width="114"
+            height="21"
+          />
+
+          <h1>Сайт в разработке</h1>
+          <p class="description">
+            Если хотите обсудить проект прямо сейчас — напишите нам по кнопке ниже
+          </p>
+
+          <a
+            id="cta-telegram"
+            class="cta-primary"
+            href="https://t.me/lozhkinvs"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M21.94 4.66c.29-1.22-.44-1.7-1.24-1.4L2.69 10.2c-1.23.48-1.21 1.18-.21 1.49l4.61 1.44 10.7-6.75c.5-.31.96-.14.59.2l-8.67 7.82-.34 4.82c.49 0 .7-.22.97-.48l2.33-2.26 4.84 3.57c.89.49 1.53.24 1.75-.82l2.68-13.57Z"
+              />
+            </svg>
+            <span>Написать в Telegram</span>
+          </a>
+
+          <div class="secondary-actions" aria-label="Другие мессенджеры">
+            <a
+              id="cta-max"
+              class="cta-secondary cta-secondary--max"
+              href="#max"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3C6.95 3 3 6.86 3 11.7c0 2.66 1.24 5.04 3.2 6.64-.13 1.07-.56 2.02-1.15 2.75-.16.2-.01.49.25.47 1.73-.14 3.31-.78 4.43-1.45.72.17 1.48.26 2.27.26 5.05 0 9-3.83 9-8.67S17.05 3 12 3Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8.4 14.5V9.3l3.6 3.5 3.6-3.5v5.2"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>MAX</span>
+            </a>
+
+            <a
+              id="cta-whatsapp"
+              class="cta-secondary cta-secondary--whatsapp"
+              href="#whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.53 2 2.06 6.47 2.06 11.98c0 1.76.46 3.48 1.33 4.99L2 22l5.17-1.36a9.94 9.94 0 0 0 4.87 1.24h.01c5.51 0 9.98-4.47 9.98-9.98A9.93 9.93 0 0 0 19.1 4.9 9.92 9.92 0 0 0 12.04 2Zm5.82 14.17c-.24.69-1.43 1.32-1.99 1.4-.51.08-1.16.11-1.88-.12-.43-.14-.99-.32-1.71-.63-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.63-1.22-3.1 0-1.48.77-2.2 1.05-2.5.27-.3.6-.38.8-.38.2 0 .4 0 .57.01.18.01.43-.07.68.52.25.6.85 2.08.93 2.23.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.32.39-.45.52-.15.15-.31.31-.13.61.17.3.78 1.28 1.67 2.08 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.12.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.82 2.05.97.3.15.5.22.58.35.07.13.07.73-.17 1.42Z"
+                />
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/coming-soon/comingSoon.js"></script>
   </body>
 </html>
