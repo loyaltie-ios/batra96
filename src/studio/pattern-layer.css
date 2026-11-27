@@ -1,0 +1,10 @@
+.published-pattern-target{position:relative;isolation:isolate}
+.published-pattern-mount,.studio-pattern-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit}
+.published-pattern-mount{z-index:-1}
+.studio-pattern-plane{position:absolute;width:200%;height:200%;transform-origin:center}
+.studio-pattern-plane>div{width:100%;height:100%}
+.studio-pattern-layer .studio-animated-grid{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.studio-surface-shader canvas{display:block;width:100%;height:100%}
+.pattern-light-text,.pattern-light-text :is(h1,h2,h3,h4,p,em,b,strong,.ink,small,li){color:#fff!important}
+.pattern-dark-text,.pattern-dark-text :is(h1,h2,h3,h4,p,em,b,strong,.ink,small,li){color:#001c2e!important}
+.blue.pattern-light-text:before{content:'';position:absolute;inset:0;border-radius:inherit;background:#225edf;pointer-events:none;z-index:-1}

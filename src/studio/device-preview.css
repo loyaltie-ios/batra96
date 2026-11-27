@@ -1,0 +1,13 @@
+.device-preview-shell{position:fixed;inset:0;display:flex;flex-direction:column;background:#e9edf2;font:430 13px/1.4 'TikTok Sans',sans-serif;color:#001c2e}
+.device-preview-toolbar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;padding:10px 16px;background:#fff;border-bottom:1px solid #e2e7eb;min-height:62px}
+.device-preview-toolbar strong{font-size:14px;margin-right:auto;font-weight:530}
+.device-preview-toolbar>div{display:flex;gap:3px;padding:3px;background:#f3f5f7;border-radius:12px}
+.device-preview-toolbar button{padding:8px 12px;border-radius:9px;background:transparent;font:inherit}
+.device-preview-toolbar button[aria-pressed=true]{background:#2c6bed;color:white}
+.device-preview-toolbar label{display:flex;align-items:center;gap:6px;color:#576974}
+.device-preview-toolbar select{font:inherit;background:#f3f5f7;border:1px solid #e2e7eb;border-radius:8px;padding:7px;color:#001c2e}
+.device-preview-toolbar a{margin-left:auto;color:#2c6bed;font-size:12px}
+.device-preview-area{flex:1;min-height:0;overflow:hidden;display:flex;justify-content:center;align-items:flex-start;padding-top:12px}
+.device-preview-frame{position:relative;background:#fcfdff;box-shadow:0 4px 28px #001c2e16;overflow:hidden;border-radius:8px}
+.device-preview-frame iframe{position:absolute;left:0;top:0;transform-origin:top left;border:0;display:block;background:#fcfdff;max-width:none}
+@media(max-width:640px){.device-preview-toolbar{gap:7px;padding:8px}.device-preview-toolbar strong{width:100%;font-size:12px}.device-preview-toolbar button{padding:7px 10px}.device-preview-toolbar a{font-size:10px}.device-preview-toolbar label{font-size:11px}}

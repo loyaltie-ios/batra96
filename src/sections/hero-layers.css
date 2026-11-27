@@ -1,0 +1,79 @@
+/* Figma: desktop 1:45 and phone 1:1759. Scoped to the three revised blocks. */
+.hero-wrap.hero-editable{height:708px;isolation:isolate;box-shadow:none;background:linear-gradient(108deg,#fcfdff,#f6f9fe);overflow:hidden}
+.hero-editable>nav{left:80px;right:80px;top:40px;width:auto;height:22px;padding:0;margin:0;z-index:4}
+.hero-editable>nav>img{width:114px;height:auto;margin:0}
+.hero-editable .hero{position:static;padding:0;border:0}
+.hero-editable .hero-copy{position:absolute;left:80px;right:40px;top:136px;padding:0;z-index:2}
+.hero-editable .hero h1{width:800px;max-width:100%;font-size:52px;line-height:1.2;letter-spacing:-1.04px;font-weight:500;background:none;color:#001c2e;text-wrap:initial}
+.hero-editable .hero h1 em{color:#576974;font-weight:500}
+.hero-editable .hero-title-ink{color:#001c2e;white-space:nowrap}
+.hero-mobile-break{display:none}
+.hero-editable .hero-copy>p.hero-description{display:block;width:720px;max-width:100%;margin-top:21px;font-size:20px;line-height:1.4;letter-spacing:0;font-weight:500;color:#445368;text-wrap:initial}
+.hero-editable .hero-description>span{display:block}
+.hero-editable .hero .actions{display:flex;flex-direction:row;align-items:center;gap:10px;margin-top:50px}
+.hero-editable .hero .primary,.hero-editable .hero .secondary{height:70px;min-height:70px;font-size:18px;font-weight:500;padding:0 20px}
+.hero-editable .hero .primary{width:240px}.hero-editable .hero .secondary{width:261px}
+.hero-editable .hero-art{display:block;position:absolute;right:0;left:auto;top:221px;bottom:auto;width:339px;height:370px;opacity:1;z-index:0;overflow:hidden;mix-blend-mode:darken}
+.hero-editable .hero-art img{display:block;position:static;width:339px;height:370px;max-width:none;object-fit:fill}
+.hero-editable .stats{position:absolute;inset:auto 0 0;height:117px;display:grid;grid-template-columns:308fr 314fr 338fr;padding:0;margin:0;gap:0;border:0}
+.hero-editable .stats>div{padding:27px 0 0 80px;text-align:left;border:0}
+.hero-editable .stats>div:last-child{padding-left:66px}
+.hero-editable .stats h3{font-size:24px;line-height:1.4;letter-spacing:0;font-weight:500;margin:0 0 8px;color:#222}
+.hero-editable .stats small{font:500 12px/1.4 'Medeo Mono',monospace;text-transform:uppercase}
+.hero-structure-lines{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:multiply;border:1px solid #eef1f5;border-top:0}
+.hero-structure-lines:before{content:'';position:absolute;left:0;right:0;bottom:116px;height:1px;background:#eef1f5}
+.hero-structure-lines i{position:absolute;bottom:0;height:117px;width:1px;background:#eef1f5;left:32.083333%}
+.hero-structure-lines i+i{left:64.791667%}
+#work .case-cover{height:643px;padding:35px;border-radius:32px}
+#work .case-cover.yurkino{background:linear-gradient(149.237deg,#564440 5.4606%,#31231f 62.279%,#000 90.414%)}
+#work .case-cover.medved{background:linear-gradient(180deg,#121826 7.864%,#42588c 75.668%,#6580be)}
+#work .case-top{position:static;display:block}
+#work .case-top h3{position:relative;z-index:2;margin:0;font-size:32px;line-height:1.06;letter-spacing:-.32px;font-weight:500;text-wrap:initial}
+#work .case-cover>p{position:absolute;left:35px;top:84px;z-index:2;margin:0;color:#fff;font-size:20px;line-height:1.4;font-weight:500}
+#work .case-site-button{position:absolute;right:25px;top:25px;z-index:3;width:207px;height:52px;padding:10px;gap:8px;border-radius:47px;font-size:16px;line-height:1.4;font-weight:500;background:#4e3d3a;backdrop-filter:blur(8.3px)}
+#work .medved .case-site-button{background:#1e273b}
+#work .case-site-button svg{width:15px;height:15px}
+@media(min-width:641px) and (max-width:999px){
+ .hero-editable>nav{left:8.333%;right:8.333%}
+ .hero-editable .hero-copy{left:8.333%;right:5%;top:136px}
+ .hero-editable .hero h1{font-size:clamp(36px,5.42vw,52px)}
+ .hero-editable .hero-copy>p.hero-description{font-size:clamp(15px,2.08vw,20px);width:83%}
+ .hero-editable .hero-art{width:25%;top:auto;bottom:117px}
+ .hero-editable .stats>div,.hero-editable .stats>div:last-child{padding-left:24px}
+ #work .case-top h3{font-size:clamp(24px,3.2vw,32px);max-width:60%}
+ #work .case-site-button{width:180px}
+ #work .case-cover>p{font-size:18px}
+}
+@media(max-width:640px){
+ .hero-wrap.hero-editable{height:642px;background:linear-gradient(180deg,#fcfdff,#f6f9fe)}
+ .hero-editable>nav{left:15px;right:15px;top:29px;height:14px}
+ .hero-editable>nav>img{width:75px;height:auto}
+ .hero-editable .hero-copy{left:15px;right:15px;top:90.38px}
+ .hero-editable .hero h1{width:290px;max-width:none;font-size:26px;line-height:1.2;letter-spacing:-.52px;text-wrap:initial}
+ .hero-editable .hero-mobile-break{display:block}
+ .hero-editable .hero h1 .hero-title-break{display:none}
+ .hero-editable .hero-title-ink{display:block}
+ .hero-editable .hero-copy>p.hero-description{display:block;width:274px;max-width:none;margin-top:15.4px;font-size:11.5px!important;line-height:1.4!important;letter-spacing:-.23px;font-weight:500;color:#576974;text-wrap:initial}
+ .hero-editable .hero-description>span{display:inline}
+ .hero-editable .hero .actions{flex-direction:column;align-items:stretch;gap:10px;margin-top:45.3px}
+ .hero-editable .hero .primary,.hero-editable .hero .secondary{width:290px;height:50px;min-height:50px;padding:0 16px;font-size:12px!important}
+ .hero-editable .hero-art{display:block;top:412px;left:14px;right:auto;bottom:auto;width:293px;height:230px;aspect-ratio:auto}
+ .hero-editable .hero-art img{position:static;width:293px;height:230px;max-width:none;object-fit:fill}
+ .hero-editable .stats,.hero-structure-lines{display:none}
+ #work .case-cover{height:404px!important;padding:25px 0 0;border-radius:25px;text-align:center}
+ #work .case-top h3{font-size:21px;line-height:1.06;letter-spacing:-.21px;white-space:nowrap;text-align:center}
+ #work .case-cover>p{left:0;right:0;top:56px;max-width:none;margin:0;font-size:11px!important;line-height:1.4!important;font-weight:500;text-align:center;letter-spacing:0;text-wrap:initial}
+ #work .case-cover>p br{display:block}
+ #work .case-site-button{top:104px;left:50%;right:auto;transform:translateX(-50%);width:145px;height:41px;min-height:41px;font-size:12px;padding:10px;gap:8px}
+ #work .case-site-button:hover{transform:translate(-50%,-1px)}
+ #work .medved .case-site-button{background:#323f5b}
+ #work .case-site-button svg{width:11px;height:11px}
+}
+/* The Figma covers use alpha video. Keep its original motion and apply the
+   inverse of each Figma crop matrix, independently for desktop and phone. */
+#work .case-cover .case-image.alpha-video{left:0;top:auto;bottom:0;width:100%;height:594px;transform-origin:0 0;transform:matrix(1,0,0,1.05050505556,-41.44767547,-2.88810064)}
+#work .case-cover.medved .case-image.alpha-video{height:541px;transform:matrix(1.0312125906236433,-.0962862357763623,.1110584458955802,1.1894209048026059,-39.835517711030974,-3.4789203701651163)}
+@media(max-width:640px){
+ #work .case-cover.yurkino .case-image.alpha-video{width:296px;height:223px!important;left:0;bottom:0;transform:matrix(1.2610396674812672,0,0,1.257597037875019,-76.99999766992154,-57.61834705663342)!important}
+ #work .case-cover.medved .case-image.alpha-video{width:296px;height:250px!important;left:0;bottom:0;transform:matrix(1.3119007912525127,-.1228311812640434,.10877523980935294,1.1681689882296813,-61.53237645434496,-2.835610003625472)!important}
+}

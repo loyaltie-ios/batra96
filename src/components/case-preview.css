@@ -1,0 +1,33 @@
+dialog.case-preview{position:fixed;inset:0;width:min(1500px,96vw);max-width:none;height:94dvh;max-height:none;margin:auto;padding:0;border:1px solid #ffffff30;border-radius:22px;background:#19212b;color:#fff;overflow:hidden;box-shadow:0 30px 120px #0006}
+.case-preview::backdrop{background:#00101ed9;backdrop-filter:blur(12px)}
+.case-preview-shell{height:100%;display:flex;flex-direction:column}
+.case-preview header{display:flex;align-items:center;gap:16px;padding:14px 20px;border-bottom:1px solid #ffffff1a;flex-shrink:0}
+.case-preview header h2{font:430 18px/1.3 'TikTok Sans',sans-serif;margin:0;flex:1;color:#fff}
+.case-preview [role=tablist]{display:flex;gap:4px;background:#ffffff0d;padding:4px;border-radius:28px}
+.case-preview button{font:430 14px/1.3 'TikTok Sans',sans-serif;border:0;cursor:pointer;color:#c8d3df;background:transparent;padding:10px 18px;border-radius:24px;transition:background .25s,color .25s}
+.case-preview button[aria-selected=true]{background:#fff;color:#001c2e}
+.case-preview .case-preview-close{width:40px;height:40px;padding:0;font-size:30px;line-height:1;background:#ffffff12;color:#fff;flex-shrink:0}
+.case-preview button:focus-visible{outline:2px solid #7baaff;outline-offset:3px}
+.case-preview-viewport{flex:1;min-height:0;overflow:hidden;background:#0b121a;display:flex;justify-content:center}
+.case-preview-device{flex-shrink:0;position:relative;overflow:hidden;background:white;transition:width .35s cubic-bezier(.4,0,.2,1)}
+.case-preview iframe{border:0;display:block;max-width:none;transform-origin:top left;background:#fff}
+.case-site-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:40px;padding:16px 32px;background:#ffffff12;color:#fff;font:430 17px/1.4 'TikTok Sans',sans-serif;cursor:pointer;white-space:nowrap;transition:background .25s,transform .25s}
+.case-site-button:hover{background:#ffffff25;transform:translateY(-1px)}
+.case-site-button svg{width:18px;height:18px;flex-shrink:0}
+@media(max-width:640px){dialog.case-preview{width:100vw;height:100dvh;border:0;border-radius:0}.case-preview header{padding:10px;gap:8px;flex-wrap:wrap}.case-preview header h2{font-size:14px;flex-basis:calc(100% - 50px);order:0}.case-preview-close{order:1}.case-preview [role=tablist]{order:2;width:100%;justify-content:center}.case-preview [role=tablist] button{flex:1;font-size:13px}.case-site-button{font-size:12px;padding:9px 18px;min-height:32px}}
+@media(prefers-reduced-motion:reduce){.case-preview-device,.case-preview button,.case-site-button{transition:none}}
+/* A case is a complete reference screen, scaled to fit both axes. */
+dialog.case-preview{width:min(1200px,92vw);height:min(840px,88dvh);border-radius:22px}
+.case-preview::backdrop{background:rgba(0,0,0,.6);backdrop-filter:none}
+.case-preview header{padding:14px 20px;align-items:center}
+.case-preview .case-preview-close{display:grid;place-items:center;width:40px;height:40px;min-width:40px;min-height:40px;padding:0;border-radius:50%;line-height:0}
+.case-preview .case-preview-close svg{display:block;flex:none}
+.case-preview-viewport{padding:16px;align-items:center}
+.case-preview-device{transition:none}
+@media(max-width:640px){
+ dialog.case-preview{width:94vw;height:90dvh;border:1px solid #ffffff30;border-radius:18px}
+ .case-preview header{padding:12px;gap:10px}
+ .case-preview header h2{font-size:14px;flex-basis:calc(100% - 50px)}
+ .case-preview [role=tablist]{width:100%}
+ .case-preview-viewport{padding:10px}
+}

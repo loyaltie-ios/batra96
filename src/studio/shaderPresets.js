@@ -1,0 +1,8 @@
+// Original local shaders inspired by the public Craftwork Studio previews.
+// No Craftwork source code or paid exports are included.
+export const shaderPresets={
+ gradient:[['soft','Soft Blend',0,['#10285c','#6598ff','#d6eaff']],['sunset','Sunset Drift',0,['#451848','#fa765b','#ffe2a1']],['aurora','Aurora Veil',1,['#13324f','#75ded9','#b5a6ff']],['candy','Candy Mesh',2,['#702fbd','#fa96d0','#97caff']],['ocean','Ocean Radial',3,['#092a58','#2a90c0','#b2eeec']],['ember','Ember Core',3,['#371225','#e24c25','#ffc359']],['mono','Mono Silk',1,['#121c2b','#8c99ab','#eef3f8']],['lime','Lime Sweep',4,['#154b3c','#b2e547','#f4f4a0']],['peach','Peach Mesh',2,['#df6d70','#f4bfa9','#fff0dc']],['twin','Twin Glow',2,['#222451','#8976ee','#ffb6d4']],['gold','Gold Leaf',1,['#4b3616','#d2a638','#fff4bd']],['ice','Ice Field',0,['#2047bd','#8bb8ff','#eff9ff']]],
+ glass:[['fluted','Fluted Mono',0,['#182532','#97a3b2','#f2f8ff']],['sunset','Fluted Sunset',0,['#2c123d','#ec6376','#ffdc96']],['mosaic','Glass Mosaic',1,['#063e3f','#42dbac','#e0ffc7']],['ripple','Ripple Glass',2,['#201762','#7566df','#bacbff']],['frosted','Frosted Candy',3,['#5a6fce','#b08cdb','#ffd4e6']],['reeded','Reeded Neon',0,['#064765','#26c8dc','#ee57ed']]],
+ studioDither:[['bayer','Bayer Mono',0,['#112238','#90a3bd','#edf4ff']],['noise','Blue Noise Sunset',1,['#341440','#ed725f','#ffe7a6']],['static','Static',1,['#152132','#8e9caf','#ffffff']],['ocean','Bayer Ocean',0,['#082e43','#2f98c0','#b7f3ee']],['torus','Dither Torus',2,['#16224b','#7990f5','#f1edff']]]
+};
+export function presetFor(c){return shaderPresets[c.effect]?.find(p=>p[0]===c.preset)||shaderPresets[c.effect]?.[0];}

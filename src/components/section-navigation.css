@@ -1,0 +1,36 @@
+.scroll-enter-pending{opacity:0;translate:0 20px}
+.section-navigation{position:fixed;z-index:40;top:28px;left:28px;width:168px;font:430 14px/1.4 'TikTok Sans',sans-serif;color:#001c2e}
+.section-navigation-logo{display:block;width:114px;margin-bottom:20px}.section-navigation-logo img{width:114px;height:22px}
+.section-navigation-links{position:static;width:auto;max-width:none;height:auto;margin:0;padding:0;display:block}
+.section-navigation-link{display:flex;align-items:center;width:auto;height:34px;gap:12px;background:transparent;border-radius:0;color:#001c2e;white-space:nowrap;transition:color .25s}
+.section-navigation-link[hidden]{display:none}
+.section-navigation-link>span:last-child{display:block;transform-origin:left center;transform:scale(calc(1 + var(--section-strength,0)*.025));transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.section-navigation-link:hover>span:last-child,.section-navigation-link:focus-visible>span:last-child{transform:scale(1.07)}
+.section-navigation-ticks{position:relative;display:block;width:18px;height:34px;flex:0 0 18px}
+.section-navigation-ticks i{position:absolute;left:0;top:5px;width:18px;height:1px;background:currentColor;transform-origin:left;transform:scaleX(calc(.34 + var(--tick-strength,0)*.66));opacity:.55;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .25s,background .25s}
+.section-navigation-ticks i:nth-child(2){top:17px;opacity:calc(.45 + var(--section-strength,0)*.55)}.section-navigation-ticks i:nth-child(3){top:29px}
+.section-navigation-link[aria-current],.section-navigation-link:hover,.section-navigation-link:focus-visible{color:#2c6bed}
+.section-navigation-link:hover i:nth-child(2),.section-navigation-link:focus-visible i:nth-child(2){transform:scaleX(1);opacity:1}
+.section-navigation-link:hover i:first-child,.section-navigation-link:hover i:last-child{transform:scaleX(.65)}
+.section-navigation-toggle{display:none}
+.pattern-studio-open .section-navigation{display:none}
+@media(max-width:1399px){
+ .section-navigation{top:14px;left:12px;width:auto}.section-navigation-toggle{display:flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid #e2e7eb;border-radius:12px;background:#fcfdfff5;box-shadow:0 3px 12px #001c2e08;font-size:12px}
+ .section-navigation-menu{display:none;margin-top:6px;padding:18px;width:204px;border:1px solid #e2e7eb;border-radius:18px;background:#fcfdff;box-shadow:0 8px 30px #001c2e0c}
+ .section-navigation.is-open .section-navigation-menu{display:block;animation:nav-open .2s ease-out}
+}
+@media(min-width:1400px){body:has(.section-navigation) .hero-wrap>nav>img{visibility:hidden}}
+@keyframes nav-open{from{opacity:0;translate:0 -5px}to{opacity:1;translate:0 0}}
+@media(max-width:640px){.section-navigation{top:4px}.section-navigation-toggle{height:28px;padding:4px 10px;font-size:11px}.section-navigation-menu{max-height:calc(100dvh - 56px);overflow-y:auto}}
+@media(prefers-reduced-motion:reduce){.scroll-enter-pending{opacity:1;translate:none}.section-navigation *{transition:none!important;animation:none!important}}
+.section-navigation-brand{position:fixed;top:28px;left:28px;width:91.2px;z-index:41;display:block}
+.section-navigation-brand img{width:91.2px;height:17.6px}
+.section-navigation{top:50%;transform:translateY(-50%);width:150px;font-size:13px;font-weight:430;color:#7b8a9e}
+.section-navigation-link{height:30px;gap:10px;color:#7b8a9e}
+.section-navigation-link[aria-current],.section-navigation-link:hover,.section-navigation-link:focus-visible{color:#001c2e}
+.section-navigation-ticks{height:30px;width:16px;flex-basis:16px}
+.section-navigation-ticks i{width:16px;top:4px}
+.section-navigation-ticks i:nth-child(2){top:15px}.section-navigation-ticks i:nth-child(3){top:26px}
+.pattern-studio-open .section-navigation-brand{display:none}
+@media(max-width:1399px){.section-navigation-brand{display:none}.section-navigation{width:auto}.section-navigation-menu{position:absolute;left:44px;top:50%;transform:translateY(-50%);margin:0;max-height:calc(100dvh - 56px);overflow:auto}.section-navigation.is-open .section-navigation-menu{animation:none}.hero-wrap>nav>img{width:91.2px;height:auto}}
+@media(max-width:640px){.section-navigation{top:4px;transform:none}.section-navigation-menu{left:0;top:34px;transform:none}.hero-wrap>nav>img{width:60px;height:auto}}
