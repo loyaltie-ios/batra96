@@ -1,13 +1,17 @@
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 
+const trailingSlashPaths = ['/realty', '/edinstvo'];
+
 const realtyRedirectMiddleware = (req, res, next) => {
-  if (req.url === '/realty' || req.url?.startsWith('/realty?')) {
-    const query = req.url.slice('/realty'.length);
-    res.statusCode = 301;
-    res.setHeader('Location', `/realty/${query}`);
-    res.end();
-    return;
+  for (const base of trailingSlashPaths) {
+    if (req.url === base || req.url?.startsWith(`${base}?`)) {
+      const query = req.url.slice(base.length);
+      res.statusCode = 301;
+      res.setHeader('Location', `${base}/${query}`);
+      res.end();
+      return;
+    }
   }
   next();
 };
@@ -31,6 +35,7 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         realty: fileURLToPath(new URL('./realty/index.html', import.meta.url)),
+        edinstvo: fileURLToPath(new URL('./edinstvo/index.html', import.meta.url)),
       },
     },
   },
