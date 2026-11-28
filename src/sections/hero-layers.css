@@ -4,9 +4,9 @@
 .hero-editable>nav>img{width:114px;height:auto;margin:0}
 .hero-editable .hero{position:static;padding:0;border:0}
 .hero-editable .hero-copy{position:absolute;left:80px;right:40px;top:136px;padding:0;z-index:2}
-.hero-editable .hero h1{width:800px;max-width:100%;font-size:52px;line-height:1.2;letter-spacing:-1.04px;font-weight:500;background:none;color:#001c2e;text-wrap:initial}
+.hero-editable .hero h1{width:800px;max-width:100%;font-size:52px;line-height:1.18;letter-spacing:-1.04px;font-weight:500;background:none;color:#001c2e;text-wrap:initial}
 .hero-editable .hero h1 em{color:#576974;font-weight:500}
-.hero-editable .hero-title-ink{color:#001c2e;white-space:nowrap}
+.hero-editable .hero-title-ink{color:#001c2e;white-space:normal}
 .hero-mobile-break{display:none}
 .hero-editable .hero-copy>p.hero-description{display:block;width:720px;max-width:100%;margin-top:21px;font-size:20px;line-height:1.4;letter-spacing:0;font-weight:500;color:#445368;text-wrap:initial}
 .hero-editable .hero-description>span{display:block}
@@ -49,13 +49,13 @@
  .hero-editable>nav{left:15px;right:15px;top:29px;height:14px}
  .hero-editable>nav>img{width:75px;height:auto}
  .hero-editable .hero-copy{left:15px;right:15px;top:90.38px}
- .hero-editable .hero h1{width:290px;max-width:none;font-size:26px;line-height:1.2;letter-spacing:-.52px;text-wrap:initial}
+ .hero-editable .hero h1{width:290px;max-width:100%;font-size:25px;line-height:1.18;letter-spacing:-.5px;text-wrap:initial}
  .hero-editable .hero-mobile-break{display:block}
  .hero-editable .hero h1 .hero-title-break{display:none}
- .hero-editable .hero-title-ink{display:block}
- .hero-editable .hero-copy>p.hero-description{display:block;width:274px;max-width:none;margin-top:15.4px;font-size:11.5px!important;line-height:1.4!important;letter-spacing:-.23px;font-weight:500;color:#576974;text-wrap:initial}
+ .hero-editable .hero-title-ink{display:block;white-space:normal}
+ .hero-editable .hero-copy>p.hero-description{display:block;width:274px;max-width:none;margin-top:14px;font-size:11.5px!important;line-height:1.4!important;letter-spacing:-.23px;font-weight:500;color:#576974;text-wrap:initial}
  .hero-editable .hero-description>span{display:inline}
- .hero-editable .hero .actions{flex-direction:column;align-items:stretch;gap:10px;margin-top:45.3px}
+ .hero-editable .hero .actions{flex-direction:column;align-items:stretch;gap:10px;margin-top:26px}
  .hero-editable .hero .primary,.hero-editable .hero .secondary{width:290px;height:50px;min-height:50px;padding:0 16px;font-size:12px!important}
  .hero-editable .hero-art{display:block;top:412px;left:14px;right:auto;bottom:auto;width:293px;height:230px;aspect-ratio:auto}
  .hero-editable .hero-art img{position:static;width:293px;height:230px;max-width:none;object-fit:fill}
