@@ -148,34 +148,3 @@ export default function ProcessStepArt({ step }) {
     </div>
   );
 }
-
-export function ProcessSupportArt() {
-  return (
-    <div className="process-support-art" aria-hidden="true">
-      <svg viewBox="0 0 112 76" fill="none">
-        {/* Soft architectural grid halo */}
-        <circle cx="56" cy="38" r="32" fill="#2c6bed" fillOpacity="0.06" />
-        <circle cx="56" cy="38" r="24" stroke="#2c6bed" strokeOpacity="0.18" strokeWidth="1" strokeDasharray="3 3" />
-
-        {/* Main layered project card with continuous growth bars */}
-        <g className="psa-sup-orbit">
-          <rect x="26" y="18" width="60" height="40" rx="11" fill="#ffffff" stroke="#d5e0ee" strokeWidth="1.2" />
-          <rect x="34" y="25" width="22" height="4" rx="2" fill="#001c2e" fillOpacity="0.16" />
-
-          {/* Rising evolution bars */}
-          <rect className="psa-sup-bar-1" x="35" y="39" width="7" height="11" rx="3.5" fill="#dce6f7" />
-          <rect className="psa-sup-bar-2" x="46" y="35" width="7" height="15" rx="3.5" fill="#9bbaf5" />
-          <rect className="psa-sup-bar-3" x="57" y="30" width="7" height="20" rx="3.5" fill="#2c6bed" />
-
-          {/* Live status indicator */}
-          <circle className="psa-sup-dot" cx="75" cy="27" r="4" fill="#16a34a" fillOpacity="0.2" />
-          <circle cx="75" cy="27" r="2" fill="#16a34a" />
-
-          {/* Subtle curved arrow signifying ongoing support */}
-          <path d="M69 47c4.2 0 7.5-3.3 7.5-7.5" stroke="#2c6bed" strokeOpacity="0.65" strokeWidth="1.4" strokeLinecap="round" />
-          <path d="M74 41.5l2.5-2.5 2.5 2.5" stroke="#2c6bed" strokeOpacity="0.65" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-        </g>
-      </svg>
-    </div>
-  );
-}
