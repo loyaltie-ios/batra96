@@ -119,11 +119,16 @@
   z-index: 1;
   top: max(5px, calc(12 * var(--car-unit)));
   left: max(5px, calc(12 * var(--car-unit)));
-  padding: .3em .6em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .45em .68em;
   border-radius: 999px;
   background: #f9fafb;
   color: #435466;
-  font: 500 clamp(7px, calc(22 * var(--car-unit)), 11px)/1.1 'Medeo Mono', monospace;
+  font: 500 clamp(7px, calc(22 * var(--car-unit)), 11px)/1 'Medeo Mono', monospace;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
   text-transform: uppercase;
   white-space: nowrap;
   pointer-events: none;
@@ -136,5 +141,12 @@
   --car-spread:.85;
   --car-front-growth:.14;
   --car-side-shrink:.08;
+ }
+ .car-caption{
+  top: 6px;
+  left: 6px;
+  padding: 4px 6px;
+  font-size: 6px;
+  line-height: 1;
  }
 }

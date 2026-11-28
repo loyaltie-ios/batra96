@@ -1,0 +1,282 @@
+/* Animated architectural header motifs for mobile process cards */
+.process-step-art {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .process .white {
+    overflow: hidden;
+  }
+
+  .process-title > small {
+    z-index: 2;
+    background: rgba(243, 245, 247, 0.92);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+
+  .process-step-art {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 126px;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+    border-radius: 24px 24px 0 0;
+    background:
+      radial-gradient(circle at 76% 36%, rgba(44, 107, 237, 0.075) 0%, rgba(44, 107, 237, 0.02) 48%, transparent 74%),
+      linear-gradient(180deg, #f7f9fc 0%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  /* Subtle fading architectural dot-grid */
+  .process-step-art::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(44, 107, 237, 0.22) 1px, transparent 1px);
+    background-size: 12px 12px;
+    opacity: 0.55;
+    -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.45) 55%, transparent 100%);
+    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.45) 55%, transparent 100%);
+  }
+
+  .process-step-num {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    font: 500 10px/1 'JetBrains Mono', monospace;
+    letter-spacing: 0.04em;
+    color: rgba(87, 105, 116, 0.45);
+  }
+
+  .process-step-svg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 2px;
+    width: 100%;
+    height: 92px;
+    display: block;
+  }
+
+  /* Step 1: Floating material cards aligning */
+  .psa-float-a {
+    animation: psaFloatA 4.8s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .psa-float-b {
+    animation: psaFloatB 5.4s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .psa-float-c {
+    animation: psaFloatC 4.2s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  /* Step 2: Wireframe skeleton blocks pulsing in sequence */
+  .psa-wire-1 {
+    animation: psaWirePulse 3.6s ease-in-out infinite;
+  }
+  .psa-wire-2 {
+    animation: psaWirePulse 3.6s ease-in-out 0.6s infinite;
+  }
+  .psa-wire-3 {
+    animation: psaWirePulse 3.6s ease-in-out 1.2s infinite;
+  }
+
+  /* Step 3: Moodboard swatches gently fanning */
+  .psa-fan-left {
+    animation: psaFanLeft 5.2s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: bottom right;
+  }
+  .psa-fan-right {
+    animation: psaFanRight 5.2s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: bottom left;
+  }
+
+  /* Step 4: Responsive frames highlight scan */
+  .psa-scan {
+    animation: psaScan 4.2s ease-in-out infinite;
+  }
+
+  /* Step 5: Data flow dashes along pipeline */
+  .psa-flow {
+    stroke-dasharray: 4 6;
+    animation: psaDash 2.2s linear infinite;
+  }
+  .psa-node-pulse {
+    animation: psaNodePulse 2.8s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  /* Step 6: Launch radar ripples */
+  .psa-ring-1 {
+    animation: psaRadar 3.2s ease-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .psa-ring-2 {
+    animation: psaRadar 3.2s ease-out 1.1s infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .psa-ring-3 {
+    animation: psaRadar 3.2s ease-out 2.2s infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+}
+
+@keyframes psaFloatA {
+  0%, 100% { transform: translate(0, 0) rotate(-4deg); }
+  50% { transform: translate(2px, -4px) rotate(-1.5deg); }
+}
+
+@keyframes psaFloatB {
+  0%, 100% { transform: translate(0, 0) rotate(3deg); }
+  50% { transform: translate(-2px, -5px) rotate(5deg); }
+}
+
+@keyframes psaFloatC {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(0, -3px); }
+}
+
+@keyframes psaWirePulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+@keyframes psaFanLeft {
+  0%, 100% { transform: rotate(-9deg) translateY(0); }
+  50% { transform: rotate(-14deg) translateY(-2px); }
+}
+
+@keyframes psaFanRight {
+  0%, 100% { transform: rotate(9deg) translateY(0); }
+  50% { transform: rotate(14deg) translateY(-2px); }
+}
+
+@keyframes psaScan {
+  0%, 100% { transform: translateX(0); opacity: 0.7; }
+  50% { transform: translateX(52px); opacity: 1; }
+}
+
+@keyframes psaDash {
+  from { stroke-dashoffset: 20; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes psaNodePulse {
+  0%, 100% { transform: scale(1); opacity: 0.85; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+
+@keyframes psaRadar {
+  0% { transform: scale(0.65); opacity: 0.55; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .process-step-art *,
+  .process-support-art * {
+    animation: none !important;
+  }
+}
+
+/* Support card ("Если сработались, то надолго") animated visual */
+.process-support {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.process-support::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 24%, rgba(44, 107, 237, 0.08) 0%, rgba(44, 107, 237, 0.02) 45%, transparent 72%);
+}
+
+.process-support-art {
+  width: 112px;
+  height: 76px;
+  margin-bottom: 18px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.process-support-art svg {
+  width: 100%;
+  height: 100%;
+  margin-bottom: 0;
+  display: block;
+}
+
+.psa-sup-bar-1 {
+  animation: psaSupBar 3.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.psa-sup-bar-2 {
+  animation: psaSupBar 3.2s ease-in-out 0.45s infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.psa-sup-bar-3 {
+  animation: psaSupBar 3.2s ease-in-out 0.9s infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.psa-sup-orbit {
+  animation: psaSupFloat 4.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.psa-sup-dot {
+  animation: psaNodePulse 2.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes psaSupBar {
+  0%, 100% { transform: scaleY(0.82); opacity: 0.75; }
+  50% { transform: scaleY(1.06); opacity: 1; }
+}
+
+@keyframes psaSupFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@media (max-width: 640px) {
+  .process-support-art {
+    width: 96px;
+    height: 66px;
+    margin-bottom: 14px;
+  }
+
+  .process-support h3 {
+    line-height: 1.22;
+  }
+}
