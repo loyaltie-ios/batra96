@@ -1,7 +1,17 @@
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 
-const trailingSlashPaths = ['/realty', '/edinstvo', '/marmax', '/schastiemoe'];
+const trailingSlashPaths = [
+  '/realty',
+  '/edinstvo',
+  '/marmax',
+  '/schastiemoe',
+  '/sovremennik',
+  '/stroyalians',
+  '/k9group',
+  '/megapolis',
+  '/vneshstroi',
+];
 
 const realtyRedirectMiddleware = (req, res, next) => {
   for (const base of trailingSlashPaths) {
@@ -38,6 +48,11 @@ export default defineConfig({
         edinstvo: fileURLToPath(new URL('./edinstvo/index.html', import.meta.url)),
         marmax: fileURLToPath(new URL('./marmax/index.html', import.meta.url)),
         schastiemoe: fileURLToPath(new URL('./schastiemoe/index.html', import.meta.url)),
+        sovremennik: fileURLToPath(new URL('./sovremennik/index.html', import.meta.url)),
+        stroyalians: fileURLToPath(new URL('./stroyalians/index.html', import.meta.url)),
+        k9group: fileURLToPath(new URL('./k9group/index.html', import.meta.url)),
+        megapolis: fileURLToPath(new URL('./megapolis/index.html', import.meta.url)),
+        vneshstroi: fileURLToPath(new URL('./vneshstroi/index.html', import.meta.url)),
       },
     },
   },
