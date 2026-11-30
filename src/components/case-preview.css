@@ -11,7 +11,7 @@ dialog.case-preview{position:fixed;inset:0;width:min(1500px,96vw);max-width:none
 .case-preview-viewport{flex:1;min-height:0;overflow:hidden;background:#0b121a;display:flex;justify-content:center}
 .case-preview-device{flex-shrink:0;position:relative;overflow:hidden;background:white;transition:width .35s cubic-bezier(.4,0,.2,1)}
 .case-preview iframe{border:0;display:block;max-width:none;transform-origin:top left;background:#fff}
-.case-site-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:40px;padding:16px 32px;background:#ffffff12;color:#fff;font:430 17px/1.4 'TikTok Sans',sans-serif;cursor:pointer;white-space:nowrap;transition:background .25s,transform .25s}
+.case-site-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:40px;padding:16px 32px;background:#ffffff12;color:#fff;font:430 17px/1.4 'TikTok Sans',sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,transform .25s}
 .case-site-button:hover{background:#ffffff25;transform:translateY(-1px)}
 .case-site-button svg{width:18px;height:18px;flex-shrink:0}
 @media(max-width:640px){dialog.case-preview{width:100vw;height:100dvh;border:0;border-radius:0}.case-preview header{padding:10px;gap:8px;flex-wrap:wrap}.case-preview header h2{font-size:14px;flex-basis:calc(100% - 50px);order:0}.case-preview-close{order:1}.case-preview [role=tablist]{order:2;width:100%;justify-content:center}.case-preview [role=tablist] button{flex:1;font-size:13px}.case-site-button{font-size:12px;padding:9px 18px;min-height:32px}}
