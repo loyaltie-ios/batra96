@@ -11,6 +11,7 @@ const trailingSlashPaths = [
   '/k9group',
   '/megapolis',
   '/vneshstroi',
+  '/kislorod',
 ];
 
 const realtyRedirectMiddleware = (req, res, next) => {
@@ -78,6 +79,7 @@ export default defineConfig({
         k9group: fileURLToPath(new URL('./k9group/index.html', import.meta.url)),
         megapolis: fileURLToPath(new URL('./megapolis/index.html', import.meta.url)),
         vneshstroi: fileURLToPath(new URL('./vneshstroi/index.html', import.meta.url)),
+        kislorod: fileURLToPath(new URL('./kislorod/index.html', import.meta.url)),
       },
     },
   },
