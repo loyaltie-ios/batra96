@@ -1,6 +1,7 @@
 import Typography, {MobileCopy} from '../components/Typography.jsx';
 
-export default function ScreencastsSection() {
+export default function ScreencastsSection({isKp = false}) {
+ const entity = isKp ? 'КП' : 'ЖК';
  return (
   <section id="screencasts">
    <header className="section-head">
@@ -25,7 +26,7 @@ export default function ScreencastsSection() {
     <article className="screencast-info">
      <h3>
       <em><Typography text="Так же будем показывать" /></em>{' '}<br />
-      <Typography text="работу над вашим ЖК" />
+      <Typography text={`работу над вашим ${entity}`} />
      </h3>
      <p data-node-id="280:9218">
       <MobileCopy lines={['с пояснениями к структуре,', 'визуалу и готовому сайту']}>

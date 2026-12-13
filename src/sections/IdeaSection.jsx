@@ -30,7 +30,8 @@ function Sticker({item,layout,board,bringToFront}){
  </button>;
 }
 
-export default function IdeaSection(){
+export default function IdeaSection({isKp=false}){
+ const entity=isKp?'КП':'ЖК';
  const mobile=useSyncExternalStore(subscribe,()=>media.matches,()=>false);
  const [project,setProject]=useState(()=>media.matches?'bear':'yurkino');
  const board=useRef(null),stack=useRef(30),tabs=useRef([]),snapshot=useRef(null),transition=useRef(null);
@@ -42,8 +43,8 @@ export default function IdeaSection(){
  const ordered=mobile?[projects[1],projects[0]]:projects;
  const bringToFront=element=>{if(element)element.style.zIndex=String(++stack.current);};
  return <section id="idea" aria-labelledby="idea-title">
-  <header className="section-head idea-heading"><h2 id="idea-title">Найдём идею в вашем ЖК</h2><p><span className="ink">Предложим визуальную идею</span> и разработаем{mobile?<br/>:' логотип,'}{mobile?'логотип, цвета и графику для сайта':<><br/>цвета и графику для сайта</>}</p></header>
-  <div className="idea-tabs" role="tablist" aria-label="Идеи для жилых комплексов" onKeyDown={event=>{
+  <header className="section-head idea-heading"><h2 id="idea-title">{`Найдём идею в вашем ${entity}`}</h2><p><span className="ink">Предложим визуальную идею</span> и разработаем{mobile?<br/>:' логотип,'}{mobile?'логотип, цвета и графику для сайта':<><br/>цвета и графику для сайта</>}</p></header>
+  <div className="idea-tabs" role="tablist" aria-label={isKp?"Идеи для коттеджных посёлков":"Идеи для жилых комплексов"} onKeyDown={event=>{
    if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const index=event.key==='Home'?0:event.key==='End'?1:1-ordered.findIndex(p=>p.id===project);chooseProject(ordered[index].id);tabs.current[index]?.focus();
   }}>{ordered.map((p,index)=><button ref={el=>{tabs.current[index]=el;}} id={`idea-tab-${p.id}`} key={p.id} type="button" role="tab" aria-selected={project===p.id} aria-controls="idea-board" tabIndex={project===p.id?0:-1} className={project===p.id?'active':''} onClick={()=>chooseProject(p.id)}><span className="tab-icon" aria-hidden="true" style={{'--icon':`url('/assets/${p.icon}')`}}/>{mobile?p.mobile:p.label}</button>)}</div>
   <p id="idea-drag-help" className="idea-sr-only">Перетаскивайте стикеры пальцем, мышью или стрелками. Home возвращает стикер на место.</p>

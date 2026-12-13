@@ -16,10 +16,17 @@ function signature(style){return JSON.stringify([style.weight,style.color,style.
 export function textRuns(text,mobile){
  const cacheKey=String(mobile)+text;if(cache.has(cacheKey))return cache.get(cacheKey);
  const needle=normalize(text);if(!needle)return null;
- let candidates=records.filter(n=>n.mobile===mobile&&n.text.includes(needle));
- if(!candidates.length&&mobile)candidates=records.filter(n=>!n.mobile&&n.text.includes(needle));
- const exact=candidates.filter(n=>n.text===needle);if(exact.length)candidates=exact;
- const options=candidates.map(n=>{const offset=n.text.indexOf(needle);return n.styles.slice(offset,offset+needle.length);});
+ const fallbackNeedle=needle.replace(/(^|[^\p{L}])КП(?=[^\p{L}]|$)/gu,'$1ЖК');
+ let matchNeedle=needle;
+ let candidates=records.filter(n=>n.mobile===mobile&&n.text.includes(matchNeedle));
+ if(!candidates.length&&mobile)candidates=records.filter(n=>!n.mobile&&n.text.includes(matchNeedle));
+ if(!candidates.length&&fallbackNeedle!==needle){
+  matchNeedle=fallbackNeedle;
+  candidates=records.filter(n=>n.mobile===mobile&&n.text.includes(matchNeedle));
+  if(!candidates.length&&mobile)candidates=records.filter(n=>!n.mobile&&n.text.includes(matchNeedle));
+ }
+ const exact=candidates.filter(n=>n.text===matchNeedle);if(exact.length)candidates=exact;
+ const options=candidates.map(n=>{const offset=n.text.indexOf(matchNeedle);return n.styles.slice(offset,offset+matchNeedle.length);});
  if(!options.length||options.some(s=>s.map(signature).join('|')!==options[0].map(signature).join('|'))){cache.set(cacheKey,null);return null;}
  const matched=options[0];let cursor=0,inSpace=true;const result=[];
  for(const char of text){
